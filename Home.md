@@ -1,5 +1,4 @@
  ## Navigeer door deze wiki heen. 
-* 📝 [Debriefing]()
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/oba-activiteitenhub-campagnesite/wiki/Ontwerp)
 * 👀 [Analyse](https://github.com/EmonaSantiago/oba-activiteitenhub-campagnesite/wiki/Analyseren)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/oba-activiteitenhub-campagnesite/wiki/Bouwen)
